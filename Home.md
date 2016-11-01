@@ -5,8 +5,15 @@ Topic | Description
 --- | ---
 [Github, Github wiki](Github) | notebook host
 [Markdown](Markdown) | documentation syntax (readme, md and wiki)
-[Presentation](Presentation) | web-based presentation
 
+
+## Demo / Presentation
+
+Topic | Description
+--- | ---
+[Presentation](Presentation) | web-based presentation
+Web Client Playgrounds | [CodePen](http://codepen.io/), [JSFiddle](https://jsfiddle.net/), [Plunkr](http://plnkr.co/)
+Server Playgrounds, API stubs | [Runnable](https://runnable.com/), [Runkit endpoints](https://runkit.com/docs/endpoint)
 
 ## Continuous integration
 Automated build, test, code analysis
