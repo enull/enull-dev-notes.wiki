@@ -4,4 +4,6 @@ Programmers notebook, links and junk
 ## Meta
 Notes and links for notebook contents, tooling and workflow.
 
+### [Github, Github wiki](Github): notebook host
+### [Git](Git): version control, edit/publish
 ### [Markdown](Markdown): (readme, md and wiki) syntax
