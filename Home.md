@@ -6,6 +6,10 @@ Topic | Description
 [Github, Github wiki](Github) | notebook host
 [Markdown](Markdown) | documentation syntax (readme, md and wiki)
 
+## Common Tools and Helpers
+Topic | Description
+--- | ---
+[bitly](https://bitly.com/) | url shortener
 
 ## Demo / Presentation
 
