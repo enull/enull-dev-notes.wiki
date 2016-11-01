@@ -1,9 +1,7 @@
 # resources
-## GFM - github flavored markdown
-* GFM (github guides): https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown
-
-## and Github wikis
-* github wiki help: https://help.github.com/articles/about-github-wikis/
+## github flavored markdown (GFM)
+* basic formatting (github help): https://help.github.com/articles/basic-writing-and-formatting-syntax/
+* mastering markdown (github guides): https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown 
 
 ## Markdown, proper
 * syntax (daringfireball): https://daringfireball.net/projects/markdown/syntax
@@ -14,5 +12,3 @@
 ## Commonmark (standardized syntax)
 * repo: https://github.com/jgm/CommonMark/
 * dingus playground: http://spec.commonmark.org/dingus/
-
-
