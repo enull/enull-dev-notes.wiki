@@ -8,4 +8,4 @@ Topic | Description
 --- | ---
 [Github, Github wiki](Github) | notebook host
 [Git](Git) | version control, edit/publish
-[Markdown](Markdown) | (readme, md and wiki) syntax
+[Markdown](Markdown) | documentation syntax (readme, md and wiki)
