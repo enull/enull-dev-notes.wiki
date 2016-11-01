@@ -11,3 +11,6 @@
 ## Commonmark (standardized syntax)
 * repo: https://github.com/jgm/CommonMark/
 * dingus playground: http://spec.commonmark.org/dingus/
+
+## More
+* Markdown to HTML Forms: https://github.com/jldec/marked-forms
