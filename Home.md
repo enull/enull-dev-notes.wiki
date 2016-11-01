@@ -25,3 +25,11 @@ Automated build, test, code analysis
 Topic | Description
 --- | ---
 [Database CI](DBCI) | database version, build and deploy
+
+
+## AuthN, AuthZ
+Authentication, authorization, identity, claims, etc.
+
+* IdentityServer3 documentation: https://identityserver.github.io/Documentation/
+* https://leastprivilege.com/2013/11/13/authorization-servers-are-good-for-you-and-your-web-apis/
+* https://dotnetcodr.com/2013/02/11/introduction-to-claims-based-security-in-net4-5-with-c-part-1/
