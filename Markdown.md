@@ -1,4 +1,3 @@
-# resources
 ## github flavored markdown (GFM)
 * basic formatting (github help): https://help.github.com/articles/basic-writing-and-formatting-syntax/
 * mastering markdown (github guides): https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown 
