@@ -1,9 +1,11 @@
-# enull-dev-notes
+## enull-dev-notes
 Programmers notebook, links and junk
 
-## Meta
+### Meta
 Notes and links for notebook contents, tooling and workflow.
 
-### [Github, Github wiki](Github): notebook host
-### [Git](Git): version control, edit/publish
-### [Markdown](Markdown): (readme, md and wiki) syntax
+Topic | Description
+--- | ---
+[Github, Github wiki](Github) | notebook host
+[Git](Git) | version control, edit/publish
+[Markdown](Markdown) | (readme, md and wiki) syntax
