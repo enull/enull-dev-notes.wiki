@@ -10,7 +10,9 @@ Topic | Description
 Topic | Description
 --- | ---
 [bitly](https://bitly.com/) | url shortener
-
+[Lorem Ipsum](http://it.lipsum.com/) | text generation
+[jslint](http://www.jslint.com/) | web ui for javascript code quality tool 
+[try coffeescript](http://coffeescript.org/#try) | web ui for javascript pre-cursor
 
 ## Demo / Presentation
 
@@ -31,6 +33,11 @@ Topic | Description
 
 ## API Documentation
 * Swagger: http://swagger.io/
+
+## Dev-In-Cloud
+* Cloud 9: https://c9.io/
+* runkit: https://runkit.com/docs/endpoint
+* runnable: https://runnable.com/
 
 ## AuthN, AuthZ
 Authentication, authorization, identity, claims, etc.
