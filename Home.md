@@ -42,7 +42,7 @@ Authentication, authorization, identity, claims, etc.
 ## Business Process / BA / Agile Methodology
 
 ### Kanban
-[trello](https://trello.com/#) | simple kanban
+* trello simple kanban: https://trello.com/#
 
 ### Agile KM (Knowledge Management)
 * https://www.cognizant.com/InsightsWhitepapers/Knowledge-Management-in-Agile-Projects.pdf
