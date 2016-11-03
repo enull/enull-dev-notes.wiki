@@ -33,3 +33,14 @@ Authentication, authorization, identity, claims, etc.
 * IdentityServer3 documentation: https://identityserver.github.io/Documentation/
 * https://leastprivilege.com/2013/11/13/authorization-servers-are-good-for-you-and-your-web-apis/
 * https://dotnetcodr.com/2013/02/11/introduction-to-claims-based-security-in-net4-5-with-c-part-1/
+
+## Business Process / BA / Agile Methodology
+
+### Agile KM (Knowledge Management)
+* https://www.cognizant.com/InsightsWhitepapers/Knowledge-Management-in-Agile-Projects.pdf
+
+### Enterprise Architecture KM (Zachman Framework)
+* Zachman Framework: https://www.zachman.com/about-the-zachman-framework
+* Comparison of Enterprise-Architecture Methodologies: https://msdn.microsoft.com/en-us/library/bb466232.aspx
+* Aspiring Architect Training, Total Solution Life Cycle: https://msdn.microsoft.com/en-us/library/bb756611.aspx
+
