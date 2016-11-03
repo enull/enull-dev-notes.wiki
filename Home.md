@@ -11,6 +11,7 @@ Topic | Description
 --- | ---
 [bitly](https://bitly.com/) | url shortener
 
+
 ## Demo / Presentation
 
 Topic | Description
@@ -28,6 +29,8 @@ Topic | Description
 --- | ---
 [Database CI](DBCI) | database version, build and deploy
 
+## API Documentation
+* Swagger: http://swagger.io/
 
 ## AuthN, AuthZ
 Authentication, authorization, identity, claims, etc.
@@ -37,6 +40,9 @@ Authentication, authorization, identity, claims, etc.
 * https://dotnetcodr.com/2013/02/11/introduction-to-claims-based-security-in-net4-5-with-c-part-1/
 
 ## Business Process / BA / Agile Methodology
+
+### Kanban
+[trello](https://trello.com/#) | simple kanban
 
 ### Agile KM (Knowledge Management)
 * https://www.cognizant.com/InsightsWhitepapers/Knowledge-Management-in-Agile-Projects.pdf
