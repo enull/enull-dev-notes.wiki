@@ -11,8 +11,13 @@ Topic | Description
 --- | ---
 [bitly](https://bitly.com/) | url shortener
 [Lorem Ipsum](http://it.lipsum.com/) | text generation
+
+### Javascript/ECMAScript Tools and Helpers
+Topic | Description
+--- | ---
 [jslint](http://www.jslint.com/) | web ui for javascript code quality tool 
 [try coffeescript](http://coffeescript.org/#try) | web ui for javascript pre-cursor
+[ES6 Compatibility](http://kangax.github.io/compat-table/es6/) |
 
 ## Demo / Presentation
 
